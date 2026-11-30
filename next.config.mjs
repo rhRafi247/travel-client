@@ -4,9 +4,12 @@ const nextConfig = {
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: false,
+  partialPrefetching: false,
   reactCompiler: true,
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: "**" }],
+  },
   turbopack: {
     rules: {
       "*.css": {
